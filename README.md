@@ -4,9 +4,9 @@ JavaScript exercises for learning prompt engineering techniques with OpenAI's GP
 
 ## Sources
 
-This project is based on content from two excellent OpenAI repositories:
+This project is based on content from two excellent repositories:
 
-- **Content Source**: [ChatGPT Prompt Engineering for Developers](https://github.com/openai/chatgpt-prompt-engineering-for-developers) - Original Jupyter notebooks containing prompt engineering concepts and examples
+- **Content Source**: [ChatGPT Prompt Engineering for Developers](https://github.com/ksm26/chatGPT-Prompt-Engineering-for-Developers) - Original Jupyter notebooks containing prompt engineering concepts and examples
   - The original course is available at: https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/
 - **Structure Source**: [OpenAI Quickstart Node.js](https://github.com/openai/openai-quickstart-node) - Project structure, JavaScript patterns, and setup methodology
 
@@ -41,8 +41,11 @@ This project is based on content from two excellent OpenAI repositories:
 
 ## Exercise Categories
 
-### Guidelines
-The `guidelines/` directory contains exercises based on fundamental prompt engineering principles. See [guidelines/README.md](guidelines/README.md) for detailed information about each exercise.
+### 01_guidelines - Fundamental Principles
+The `01_guidelines/` directory contains exercises based on fundamental prompt engineering principles. See [01_guidelines/README.md](01_guidelines/README.md) for detailed information about each exercise.
+
+### 02_iterative - Iterative Development
+The `02_iterative/` directory contains exercises demonstrating the iterative process of refining prompts to generate better outputs. See [02_iterative/README.md](02_iterative/README.md) for detailed information about each exercise.
 
 ## Tips for Experimentation
 
@@ -54,9 +57,8 @@ The `guidelines/` directory contains exercises based on fundamental prompt engin
 
 ## Future Additions
 
-This repository currently contains the Guidelines exercises. Future additions may include:
+This repository currently contains the Guidelines and Iterative exercises. Future additions may include:
 
-- Iterative prompt development techniques
 - Text summarization strategies
 - Sentiment analysis and information extraction
 - Text transformation and translation
