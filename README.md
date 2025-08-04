@@ -47,6 +47,9 @@ The `01_guidelines/` directory contains exercises based on fundamental prompt en
 ### 02_iterative - Iterative Development
 The `02_iterative/` directory contains exercises demonstrating the iterative process of refining prompts to generate better outputs. See [02_iterative/README.md](02_iterative/README.md) for detailed information about each exercise.
 
+### 03_summarizing - Text Summarization
+The `03_summarizing/` directory contains exercises focused on text summarization techniques with different constraints and audience targeting. See [03_summarizing/README.md](03_summarizing/README.md) for detailed information about each exercise.
+
 ## Tips for Experimentation
 
 - **Fork this repository** to create your own copy for experimentation
@@ -57,9 +60,8 @@ The `02_iterative/` directory contains exercises demonstrating the iterative pro
 
 ## Future Additions
 
-This repository currently contains the Guidelines and Iterative exercises. Future additions may include:
+This repository currently contains the Guidelines, Iterative, and Summarizing exercises. Future additions may include:
 
-- Text summarization strategies
 - Sentiment analysis and information extraction
 - Text transformation and translation
 - Content expansion techniques
