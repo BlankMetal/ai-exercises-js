@@ -7,13 +7,13 @@ These exercises are based on the fundamental principles of prompt engineering fr
 Each exercise can be run independently:
 
 ```bash
-node guidelines/01_delimiters.js
-node guidelines/02_structured-output.js
-node guidelines/03_conditional-checking.js
-node guidelines/04_few-shot-prompting.js
-node guidelines/05_step-by-step-thinking.js
-node guidelines/06_work-out-solution.js
-node guidelines/07_hallucinations.js
+node 01_guidelines/01_delimiters.js
+node 01_guidelines/02_structured-output.js
+node 01_guidelines/03_conditional-checking.js
+node 01_guidelines/04_few-shot-prompting.js
+node 01_guidelines/05_step-by-step-thinking.js
+node 01_guidelines/06_work-out-solution.js
+node 01_guidelines/07_hallucinations.js
 ```
 
 ## Exercise Overview
