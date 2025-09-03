@@ -50,6 +50,9 @@ The `02_iterative/` directory contains exercises demonstrating the iterative pro
 ### 03_summarizing - Text Summarization
 The `03_summarizing/` directory contains exercises focused on text summarization techniques with different constraints and audience targeting. See [03_summarizing/README.md](03_summarizing/README.md) for detailed information about each exercise.
 
+### 04_transforming - Text Transformation
+The `04_transforming/` directory contains exercises demonstrating text transformation capabilities including language translation, tone adjustment, format conversion, and grammar checking. See [04_transforming/README.md](04_transforming/README.md) for detailed information about each exercise.
+
 ## Tips for Experimentation
 
 - **Fork this repository** to create your own copy for experimentation
@@ -60,10 +63,9 @@ The `03_summarizing/` directory contains exercises focused on text summarization
 
 ## Future Additions
 
-This repository currently contains the Guidelines, Iterative, and Summarizing exercises. Future additions may include:
+This repository currently contains the Guidelines, Iterative, Summarizing, and Transforming exercises. Future additions may include:
 
 - Sentiment analysis and information extraction
-- Text transformation and translation
 - Content expansion techniques
 - Chatbot conversation patterns
 
